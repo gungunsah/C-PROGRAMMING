@@ -6,6 +6,7 @@ programming
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/gungunsah/LeetCode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 ## Tree
 |  |
@@ -59,6 +60,7 @@ programming
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gungunsah/LeetCode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gungunsah/LeetCode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Stack
@@ -78,4 +80,16 @@ programming
 |  |
 | ------- |
 | [0449-serialize-and-deserialize-bst](https://github.com/gungunsah/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
