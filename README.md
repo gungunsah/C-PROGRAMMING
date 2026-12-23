@@ -54,11 +54,13 @@ programming
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gungunsah/LeetCode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gungunsah/LeetCode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0347-top-k-frequent-elements](https://github.com/gungunsah/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 ## Hash Table
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gungunsah/LeetCode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0347-top-k-frequent-elements](https://github.com/gungunsah/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -88,6 +90,7 @@ programming
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/gungunsah/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 ## Merge Sort
 |  |
 | ------- |
@@ -100,6 +103,7 @@ programming
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/gungunsah/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -112,4 +116,12 @@ programming
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/gungunsah/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Greedy
+|  |
+| ------- |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+## Sliding Window
+|  |
+| ------- |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/gungunsah/LeetCode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 <!---LeetCode Topics End-->
